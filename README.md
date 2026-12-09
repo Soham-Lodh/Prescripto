@@ -10,7 +10,7 @@
 
 **Production-Grade Healthcare Appointment Management System**
 
-[Live Application]([https://prescripto-approintments.vercel.app]) · [Admin & Doctor Portal](https://prescripto-admin-lyart.vercel.app/doctor-list)
+[Live Application](https://prescripto-approintments.vercel.app) · [Admin & Doctor Portal](https://prescripto-admin-lyart.vercel.app/doctor-list)
 
 </div>
 
